@@ -1,0 +1,23 @@
+# Configurações do Sistema de Assistência Virtual
+# Copie este arquivo para .env e configure conforme necessário
+
+# Configurações de Áudio
+AUDIO_DEVICE_INDEX=0
+VOICE_RATE=150
+VOICE_VOLUME=0.9
+
+# Configurações de Reconhecimento de Fala
+LANGUAGE=pt-BR
+ENERGY_THRESHOLD=4000
+PAUSE_THRESHOLD=0.8
+
+# Configurações de Localização (para busca de farmácias)
+DEFAULT_LOCATION=São Paulo, Brasil
+
+# Configurações da Wikipedia
+WIKIPEDIA_LANGUAGE=pt
+WIKIPEDIA_MAX_SENTENCES=3
+
+# Configurações de Log
+LOG_LEVEL=INFO
+LOG_FILE=assistant.log
